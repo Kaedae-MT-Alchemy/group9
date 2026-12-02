@@ -1,0 +1,12 @@
+* [33m5f7885c[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Move How we work section to Home page
+* [33mb41c71f[m Add image setup documentation and script
+* [33mbd123d7[m Add website images and assets
+* [33md29b27e[m Update MT Alchemy website
+* [33m73bf753[m Add app screenshots and ignore reports and Firebase cache
+* [33mc9fc643[m Restructure app into modules and add store, courses and dashboards
+* [33mfcaf015[m Upload MT Alchemy client project
+* [33m83fafb1[m Submit MT Alchemy Flutter application
+*   [33m68446b9[m[33m ([m[1;31mgroup/main[m[33m, [m[1;31mgroup/HEAD[m[33m)[m Merge employer repository with Flutter project
+[32m|[m[33m\[m  
+[32m|[m * [33m45aff4a[m Initial commit
+* [33mb1ac72d[m Initial commit - MT Alchemy project
